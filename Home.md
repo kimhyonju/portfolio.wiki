@@ -6,5 +6,5 @@ Welcome to the portfolio wiki
 ### リンク集
 
 * あ
-* ｗ
+* [[텍스트 점등|텍스트 점등]]
 * ｓ
